@@ -5,3 +5,4 @@
 - séparation stricte Duo / Trio : La liste Duo ne s'infiltre plus jamais dans la liste Trio.
 - libellé de statut : Toujours « A voir » (jamais « Pas encore »).
 - Clé Maître Créateur (Vision) : Accès universel absolu à toutes les listes sans exception (présentes et futures) via `?access=vision` ou `?access=master`.
+- ne pas donner la clé dans le texte de la page de verrouillage qui la demande. Il etait ecris "entrez 'xyltax ou votre clé...", ce qui n'a pas de sens puisque c'est pour sécuriser  
