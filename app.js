@@ -1261,7 +1261,7 @@ function createCardHtml(anime) {
               title="Choisir le statut directement" 
               class="w-full sm:w-auto appearance-none pl-2.5 pr-6 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border border-[#2a2f42] transition cursor-pointer ${statusInfo.class} bg-[#181b26] hover:bg-[#202433] focus:outline-none focus:ring-1 focus:ring-brand-500 shadow-sm">
               <option value="watching" class="bg-[#181b26] text-amber-400 font-semibold py-1" ${anime.status === 'watching' ? 'selected' : ''}>🕗 En cours</option>
-              <option value="completed" class="bg-[#181b26] text-emerald-400 font-semibold py-1" ${anime.status === 'completed' ? 'selected' : ''}>✅ Validé</option>
+              <option value="completed" class="bg-[#181b26] text-emerald-400 font-semibold py-1" ${anime.status === 'completed' ? 'selected' : ''}>✅ Terminé</option>
               <option value="dropped" class="bg-[#181b26] text-rose-400 font-semibold py-1" ${anime.status === 'dropped' ? 'selected' : ''}>❌ A voir</option>
             </select>
             <i data-lucide="chevron-down" class="w-3 h-3 absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none opacity-60"></i>
