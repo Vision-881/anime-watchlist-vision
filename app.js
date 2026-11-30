@@ -158,7 +158,7 @@ let currentCategoryFilter = 'all';
 const STATUS_MAP = {
   completed: {
     label: "Terminé",
-    badge: "Validé",
+    badge: "Terminé",
     textClass: "text-emerald-400",
     borderClass: "border-emerald-500/40",
     badgeBg: "bg-emerald-950/90",
